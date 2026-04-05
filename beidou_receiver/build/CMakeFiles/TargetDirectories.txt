@@ -1,0 +1,3 @@
+/home/knrl/Documents/m2-beidou-sdr-sim/beidou_receiver/build/CMakeFiles/receiver.dir
+/home/knrl/Documents/m2-beidou-sdr-sim/beidou_receiver/build/CMakeFiles/edit_cache.dir
+/home/knrl/Documents/m2-beidou-sdr-sim/beidou_receiver/build/CMakeFiles/rebuild_cache.dir
